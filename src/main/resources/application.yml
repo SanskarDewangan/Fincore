@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: fincore
+  datasource:
+    url: jdbc:postgresql://localhost:5433/fincore
+    username: fincore
+    password: fincore_dev_password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
